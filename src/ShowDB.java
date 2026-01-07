@@ -6,7 +6,7 @@ public class ShowDB{
         String oracleDriver="oracle.jdbc.OracleDriver";
         String oracleUrl="jdbc:oracle:thin:@localhost:1521:XE";
         String userName="system";
-        String password="@T1u6e04";
+        String password="password";
 
         Connection con = null;
         Statement stmt = null;
